@@ -1,59 +1,61 @@
-# highdmin_django
+# 🎓 Sistema Académico - Julio Copa
 
-Highdmin - Fully Responsive Bootstrap Web Application ui kit
+Proyecto desarrollado en Django como parte del curso.
 
-[![Built with Cookiecutter Django](https://img.shields.io/badge/built%20with-Cookiecutter%20Django-ff69b4.svg?logo=cookiecutter)](https://github.com/cookiecutter/cookiecutter-django/)
-[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+---
 
-License: MIT
+## 📌 Descripción
 
-## Settings
+Sistema de Gestión Académica que permite:
 
-Moved to [settings](https://cookiecutter-django.readthedocs.io/en/latest/1-getting-started/settings.html).
+- Autenticación de usuarios
+- Panel administrativo
+- Gestión de cursos
+- Interfaz moderna basada en Bootstrap 5
+- Base de datos SQLite
 
-## Basic Commands
+---
 
-### Setting Up Your Users
+## 🛠 Tecnologías utilizadas
 
-- To create a **normal user account**, just go to Sign Up and fill out the form. Once you submit it, you'll see a "Verify Your E-mail Address" page. Go to your console to see a simulated email verification message. Copy the link into your browser. Now the user's email should be verified and ready to go.
+- Python 3
+- Django
+- Bootstrap 5
+- SQLite
+- HTML / CSS
 
-- To create a **superuser account**, use this command:
+---
 
-      $ python manage.py createsuperuser
+## ⚙️ Instalación
 
-For convenience, you can keep your normal user logged in on Chrome and your superuser logged in on Firefox (or similar), so that you can see how the site behaves for both kinds of users.
+1. Clonar el repositorio:
 
-### Type checks
+   git clone URL_DEL_REPOSITORIO
 
-Running type checks with mypy:
+2. Crear entorno virtual:
 
-    $ mypy highdmin
+   python -m venv env
 
-### Test coverage
+3. Activar entorno:
 
-To run the tests, check your test coverage, and generate an HTML coverage report:
+   Windows:
+   env\Scripts\activate
 
-    $ coverage run -m pytest
-    $ coverage html
-    $ open htmlcov/index.html
+4. Instalar dependencias:
 
-#### Running tests with pytest
+   pip install -r requirements.txt
 
-    $ pytest
+5. Ejecutar migraciones:
 
-### Live reloading and Sass CSS compilation
+   python manage.py migrate
 
-Moved to [Live reloading and SASS compilation](https://cookiecutter-django.readthedocs.io/en/latest/2-local-development/developing-locally.html#using-webpack-or-gulp).
+6. Ejecutar servidor:
 
-## Deployment
+   python manage.py runserver
 
-The following details how to deploy this application.
+---
 
-### Custom Bootstrap Compilation
+## 👨‍💻 Autor
 
-The generated CSS is set up with automatic Bootstrap recompilation with variables of your choice.
-Bootstrap v5 is installed using npm and customised by tweaking your variables in `static/sass/custom_bootstrap_vars`.
-
-You can find a list of available variables [in the bootstrap source](https://github.com/twbs/bootstrap/blob/v5.1.3/scss/_variables.scss), or get explanations on them in the [Bootstrap docs](https://getbootstrap.com/docs/5.1/customize/sass/).
-
-Bootstrap's javascript as well as its dependencies are concatenated into a single file: `static/js/vendors.js`.
+Julio Copa  
+2026

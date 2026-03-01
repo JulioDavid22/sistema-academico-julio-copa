@@ -5,23 +5,20 @@
 
 <head>
   <meta charset="utf-8" />
-  <title>{% block title %}{% endblock title %} | Highdmin - Responsive Bootstrap 5 Admin Dashboard</title>
+  <title>{% block title %}{% endblock title %} | Sistema Académico - Julio Copa</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta content="A fully featured admin theme which can be used to build CRM, CMS, etc." name="description" />
-  <meta content="Coderthemes" name="author" />
+  <meta content="Sistema de Gestión Académica desarrollado en Django." name="description" />
+  <meta content="Julio Copa" name="author" />
 
   <!-- App favicon -->
   <link rel="shortcut icon" href="{% static 'images/favicon.ico' %}">
+
   {% block css %}
-  <!-- Your stuff: Third-party CSS libraries go here -->
-  <!-- This file stores project-specific CSS -->
 
   {% block extra_css %}{% endblock extra_css %}
 
   <link href="{% static 'css/vendor.css' %}" rel="stylesheet" />
-  
   <link href="{% static 'css/app.css' %}" rel="stylesheet" />
-  
   <link href="{% static 'css/icons.css' %}" rel="stylesheet" />
 
   <script src="{% static 'js/config.js' %}"></script>
@@ -34,13 +31,9 @@
 
   {% block content %}{% endblock content %}
 
-
   {% block javascript %}
 
-  <!-- Vendor dependencies bundled as one file -->
   <script src="{% static 'js/vendors.min.js' %}"></script>
-
-  <!-- place project specific Javascript in this file -->
   <script src="{% static 'js/app.js' %}"></script>
 
   {% block extra_javascript %}{% endblock extra_javascript %}

@@ -57,12 +57,8 @@ LOCALE_PATHS = [str(BASE_DIR / "locale")]
 
 DATABASES = {
     "default": {
-        "ENGINE": "django.db.backends.postgresql",
-        "NAME": "mini_lms_clon_db",
-        "USER": "mini_lms_clon_u",
-        "PASSWORD": "TU_PASSWORD",
-        "HOST": "127.0.0.1",
-        "PORT": "5433",
+        "ENGINE": "django.db.backends.sqlite3",
+        "NAME": BASE_DIR / "db.sqlite3",
     }
 }
 
@@ -247,6 +243,7 @@ EMAIL_TIMEOUT = 5
 # ------------------------------------------------------------------------------
 # Django Admin URL.
 ADMIN_URL = "admin/"
+SITE_NAME = "Plataforma Académica Daniel Julio Copa"
 # https://docs.djangoproject.com/en/dev/ref/settings/#admins
 ADMINS = [("""coderthemes""", "coderthemes@example.com")]
 # https://docs.djangoproject.com/en/dev/ref/settings/#managers
